@@ -15,7 +15,7 @@
       ]
     },
     "fantomas": {
-      "version": "8.1.4",
+      "version": "8.1.6",
       "commands": [
         "fantomas"
       ]
